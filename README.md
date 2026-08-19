@@ -1,3 +1,5 @@
+
+
 # quant1024
 
 [![PyPI version](https://badge.fury.io/py/quant1024.svg)](https://pypi.org/project/quant1024/)
@@ -56,7 +58,7 @@ pip install quant1024
 ### Method 2: Install from Git Repository
 
 ```bash
-pip install git+https://github.com/yourusername/quant1024.git
+pip install git+https://github.com/chuci-qin/quant1024.git
 ```
 
 ### Method 3: Install from Local Source
